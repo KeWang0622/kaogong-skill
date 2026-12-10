@@ -33,7 +33,7 @@ The project follows the [Agent Skills](https://agentskills.io/) standard. Portab
 >
 > Try a follow-up: how many more requests did the center handle this month?
 
-See [more examples in Chinese](docs/EXAMPLES.md), including official-document correction, applied writing, and a study card you can bring to your next conversation.
+See [more examples in Chinese](docs/EXAMPLES.md), including national exam competition figures, interview follow-ups, and a study card you can bring to your next conversation.
 
 ## Get started
 

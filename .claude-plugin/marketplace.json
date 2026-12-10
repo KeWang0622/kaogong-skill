@@ -6,14 +6,14 @@
     "url": "https://github.com/KeWang0622"
   },
   "description": "考公AI导师 — 公务员与事业单位备考技能。",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "plugins": [
     {
       "name": "kaogong-skill",
       "source": "./",
       "displayName": "考公AI导师 Kaogong Tutor",
       "description": "公务员与事业单位 AI 备考：行测、申论、职测、综应、公基、公文、面试、时政、报考、学习计划与错题复盘。",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "author": {
         "name": "Ke Wang",
         "url": "https://github.com/KeWang0622"
